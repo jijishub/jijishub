@@ -1,4 +1,4 @@
-<h3 align="center">Hello! 🪷 </h3>
+<h3 align="center">Mabuhay! 🪷 </h3>
 
 <p align="center">
   I'm <b><a href="https://jizellecasia.vercel.app" target="_blank">Jizelle</a></b>, an IT professional, engineer, and creative based in Metro Manila. 
@@ -6,7 +6,7 @@
 
 <p align="center">
   Currently working as <b>Junior Solutions Engineer</b> @ <b>MergePoint AI.</b>
-  On the side, I run <b><a href="https://linktr.ee/cloudji" target="_blank">Cloudji</a></b> ☁️, an independent digital product brand with over 6,500 followers and 15,000+ downloads worldwide. 
+  On the side, I run <b><a href="https://linktr.ee/cloudji" target="_blank">Cloudji</a></b> ☁️, an independent digital product brand with over 6,500 followers and 18,000+ downloads worldwide. 
 </p>
 
 <p align="center">
