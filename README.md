@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  Outside of work, I love to read and collect books, play video games, and do all sorts of art and tech. I like all things science, and I have a gazillion hobbies.
+  Outside of work, I love to read and collect books, get into physical wellness, play video games, and do all sorts of art and tech. I like all things science, and I have a gazillion hobbies.
 </p>
 
 ---
